@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Online Tutor</title>
+  <meta name="description" content="Professional online teacher portfolio with a modern, responsive design for international students." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <style>
+    body {font-family: 'Poppins', sans-serif; background-color: #f9fafc; color: #212529;}
+    header {background: linear-gradient(135deg, #007bff, #6610f2); color: white; padding: 2rem 0;}
+    header h1 {font-weight: 700; font-size: 2rem;}
+    header p {font-size: 1rem; margin-bottom: 0;}
+    nav a {color: white; text-decoration: none; font-weight: 500; margin: 0 10px; transition: 0.3s;}
+    nav a:hover {color: #ffe082;}
+
+    .hero {padding: 4rem 0; background: #ffffff; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: -50px;}
+    .hero img {border-radius: 20px; width: 100%;}
+    .btn-primary {background: linear-gradient(90deg, #007bff, #6610f2); border: none; border-radius: 30px; padding: 10px 25px;}
+    .btn-primary:hover {opacity: 0.9;}
+
+    .section-title {font-weight: 700; text-align: center; margin-bottom: 2rem; color: #343a40;}
+    .card {border: none; border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.07); transition: transform 0.3s;}
+    .card:hover {transform: translateY(-5px);}
+
+    footer {background: #212529; color: white; padding: 2rem 0; text-align: center;}
+  </style>
+</head>
+<body>
+  <header class="text-center">
+    <div class="container">
+      <h1>Your Name — Online Tutor</h1>
+      <p>Professional English & Communication Classes for International Students</p>
+      <nav class="mt-3">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero container d-lg-flex align-items-center justify-content-between">
+    <div class="col-lg-6">
+      <h2 class="fw-bold mb-3">Learn Confident Communication & English Skills Online</h2>
+      <p class="text-muted mb-4">I’m <strong>Your Name</strong>, an experienced online teacher offering 1-on-1 and small-group sessions tailored to your goals. Students from USA, Canada, and Europe trust me for flexible, engaging learning.</p>
+      <a href="#contact" class="btn btn-primary me-2">Book Free Demo</a>
+      <a href="#courses" class="btn btn-outline-primary rounded-pill">View Courses</a>
+    </div>
+    <div class="col-lg-5 mt-4 mt-lg-0">
+      <img src="https://via.placeholder.com/500x400.png?text=Online+Tutor" alt="Tutor Image" />
+    </div>
+  </section>
+
+  <section id="courses" class="container my-5">
+    <h2 class="section-title">Courses & Services</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>1-on-1 Personalized Classes</h4>
+          <p>Tailored sessions focused on speaking, writing, pronunciation, and test prep (IELTS, TOEFL basics).</p>
+          <ul>
+            <li>Custom lesson plans</li>
+            <li>Flexible timings</li>
+            <li>Progress tracking</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>Group Workshops</h4>
+          <p>Interactive group sessions for communication and confidence-building.</p>
+          <ul>
+            <li>Business English</li>
+            <li>Conversation Clubs</li>
+            <li>Pronunciation Practice</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="container my-5">
+    <h2 class="section-title">Student Reviews</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-4">“An amazing tutor! My speaking confidence improved rapidly.” — Emma, USA</div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4">“Well-structured lessons and very clear communication.” — Liam, UK</div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4">“Highly recommended! Lessons fit perfectly with my schedule.” — Sophia, Canada</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container my-5">
+    <h2 class="section-title">Get in Touch</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form class="card p-4" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="name" name="Name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" name="Email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="Message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name — Online Tutor | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
